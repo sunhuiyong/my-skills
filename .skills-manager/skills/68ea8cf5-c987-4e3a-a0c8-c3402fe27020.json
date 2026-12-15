@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "68ea8cf5-c987-4e3a-a0c8-c3402fe27020",
+  "path": "tdd",
+  "path_key": "tdd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

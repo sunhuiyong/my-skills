@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a881de5-687a-41cf-902a-a1425ba47d58",
+  "path": "superset-doctor",
+  "path_key": "superset-doctor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

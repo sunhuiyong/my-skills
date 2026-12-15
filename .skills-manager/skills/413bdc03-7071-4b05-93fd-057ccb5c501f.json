@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "413bdc03-7071-4b05-93fd-057ccb5c501f",
+  "path": "hermes-gateway-operations",
+  "path_key": "hermes-gateway-operations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

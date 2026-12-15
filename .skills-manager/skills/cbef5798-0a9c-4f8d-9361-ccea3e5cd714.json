@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cbef5798-0a9c-4f8d-9361-ccea3e5cd714",
+  "path": "superset-computer",
+  "path_key": "superset-computer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

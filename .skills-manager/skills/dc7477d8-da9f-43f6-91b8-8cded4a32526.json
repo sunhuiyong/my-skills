@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc7477d8-da9f-43f6-91b8-8cded4a32526",
+  "path": "hermes-agent",
+  "path_key": "hermes-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

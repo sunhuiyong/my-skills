@@ -1,0 +1,51 @@
+#!/usr/bin/expect -f
+
+set production_script [lindex $argv 0]
+set scenario [lindex $argv 1]
+set fake_script [file join [file dirname [file normalize [info script]]] fake_douyu_menu.exp]
+set stream [open $production_script r]
+set script [read $stream]
+close $stream
+set original {spawn -noecho /usr/bin/ssh -tt -F $ssh_config $alias}
+set simulated "spawn -noecho /usr/bin/expect -f $fake_script"
+set script [string map [list $original $simulated] $script]
+if {[string first $simulated $script] < 0} { error "spawn substitution did not apply" }
+
+set simulated_path "/private/tmp/douyu-menu-sim-[pid].exp"
+set script_stream [open $simulated_path w]
+puts -nonewline $script_stream $script
+close $script_stream
+set transcript_path "/private/tmp/douyu-menu-transcript-[pid].log"
+set transcript_stream [open $transcript_path w]
+close $transcript_stream
+log_user 0
+set helper_timeout 15
+if {$scenario eq "cleanup_stalls"} {
+    set env(SSH_SKILL_TEST_CLEANUP_STALL) 1
+    set helper_timeout 5
+}
+set started_at [clock milliseconds]
+spawn -noecho /usr/bin/expect -f $simulated_path prod cpp.a108-26-4.live.volc-bj-a hostname $helper_timeout $transcript_path
+expect {
+    -re {\{"success":(true|false)[^\r\n]*\}} { set result $expect_out(0,string) }
+    eof { set result $expect_out(buffer) }
+    timeout { set result "timed out" }
+}
+catch {expect eof}
+set completion [wait]
+set status [lindex $completion 3]
+set elapsed_ms [expr {[clock milliseconds] - $started_at}]
+set transcript_stream [open $transcript_path r]
+set transcript [read $transcript_stream]
+close $transcript_stream
+file delete $simulated_path $transcript_path
+
+if {$status != 0 || ![string match {*"success":true*} $result] || ![string match {*target-host*} $transcript]} {
+    puts stderr "FAILED status=$status result=$result transcript=$transcript"
+    exit 1
+}
+if {$scenario eq "cleanup_stalls" && $elapsed_ms > 3000} {
+    puts stderr "FAILED completed hostname waited $elapsed_ms ms for an unresponsive cleanup menu"
+    exit 1
+}
+puts "PASS: menu repaints do not prevent reaching target-host"

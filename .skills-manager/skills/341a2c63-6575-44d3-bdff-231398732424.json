@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "341a2c63-6575-44d3-bdff-231398732424",
+  "path": "lark-attendance",
+  "path_key": "lark-attendance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

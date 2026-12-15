@@ -1,0 +1,4 @@
+interface:
+  display_name: "查询服务数据库表 DDL"
+  short_description: "查询测试或线上服务实际使用的 MySQL 表结构，支持双环境对比"
+  default_prompt: "使用 $querying-service-table-ddl，确认 live/online 环境，按代码→已部署配置→唯一匹配的 DBA 表记录→DDL 完成只读查询。源码确认配置键后优先使用 read_deployed_database.py 输出脱敏部署依据，直接交给 query_table_ddl.py --deployment - 自动分页、唯一匹配并获取 DDL，复用共享缓存，合并版本依据和 SQL 返回；双环境分别验证后再比较，未完成阶段明确报告缺口。"

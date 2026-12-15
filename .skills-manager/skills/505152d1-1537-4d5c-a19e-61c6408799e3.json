@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "505152d1-1537-4d5c-a19e-61c6408799e3",
+  "path": "design-an-interface",
+  "path_key": "design-an-interface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

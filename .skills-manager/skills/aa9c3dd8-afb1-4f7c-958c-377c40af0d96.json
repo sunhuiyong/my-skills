@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa9c3dd8-afb1-4f7c-958c-377c40af0d96",
+  "path": "ask-matt",
+  "path_key": "ask-matt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

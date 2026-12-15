@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fc3f3fc-789a-4400-81c4-236091487bb8",
+  "path": "wait-what",
+  "path_key": "wait-what",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

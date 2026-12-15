@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15987c67-70f2-47be-84f0-d7388c0eaf47",
+  "path": "document-to-action-items",
+  "path_key": "document-to-action-items",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

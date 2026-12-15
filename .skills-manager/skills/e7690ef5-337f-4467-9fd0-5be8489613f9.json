@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e7690ef5-337f-4467-9fd0-5be8489613f9",
+  "path": "gitnexus-work",
+  "path_key": "gitnexus-work",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

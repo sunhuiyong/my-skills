@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8a13521-9c24-48c1-a125-b52b81e1a47d",
+  "path": "superset-panes",
+  "path_key": "superset-panes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

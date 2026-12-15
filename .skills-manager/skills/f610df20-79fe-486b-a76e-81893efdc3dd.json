@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f610df20-79fe-486b-a76e-81893efdc3dd",
+  "path": "apple-apps",
+  "path_key": "apple-apps",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

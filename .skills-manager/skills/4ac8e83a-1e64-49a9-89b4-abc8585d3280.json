@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ac8e83a-1e64-49a9-89b4-abc8585d3280",
+  "path": "setup-pre-commit",
+  "path_key": "setup-pre-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

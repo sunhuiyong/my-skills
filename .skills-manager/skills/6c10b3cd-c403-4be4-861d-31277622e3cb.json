@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6c10b3cd-c403-4be4-861d-31277622e3cb",
+  "path": "hermes-update-review",
+  "path_key": "hermes-update-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

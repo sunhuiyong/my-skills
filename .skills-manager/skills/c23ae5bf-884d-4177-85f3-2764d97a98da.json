@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c23ae5bf-884d-4177-85f3-2764d97a98da",
+  "path": "lark-okr",
+  "path_key": "lark-okr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

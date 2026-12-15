@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a23749e5-26f7-481f-ad50-2d2699f8635e",
+  "path": "creative-ideation",
+  "path_key": "creative-ideation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

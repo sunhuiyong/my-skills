@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd41e112-8abc-4ba5-a059-4327005c93a6",
+  "path": "dy-virtual-project-bootstrap-2",
+  "path_key": "dy-virtual-project-bootstrap-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

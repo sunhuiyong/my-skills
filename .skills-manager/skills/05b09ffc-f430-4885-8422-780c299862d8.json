@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "05b09ffc-f430-4885-8422-780c299862d8",
+  "path": "microsoft-office",
+  "path_key": "microsoft-office",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

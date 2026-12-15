@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "566cc4cc-468a-43fd-a083-eb72d0fb4f04",
+  "path": "gitnexus-refactoring-2",
+  "path_key": "gitnexus-refactoring-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

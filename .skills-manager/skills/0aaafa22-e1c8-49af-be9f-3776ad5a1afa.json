@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0aaafa22-e1c8-49af-be9f-3776ad5a1afa",
+  "path": "outlines",
+  "path_key": "outlines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

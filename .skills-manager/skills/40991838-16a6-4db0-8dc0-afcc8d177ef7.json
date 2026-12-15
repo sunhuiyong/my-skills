@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40991838-16a6-4db0-8dc0-afcc8d177ef7",
+  "path": "gitnexus-pdg-query",
+  "path_key": "gitnexus-pdg-query",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaf3208d-ad2a-4798-a8de-ace536c95bf4",
+  "path": "pokemon-player",
+  "path_key": "pokemon-player",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

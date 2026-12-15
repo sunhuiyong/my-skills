@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf4a2c9e-5a3f-4e14-a6c9-c198c52e81ad",
+  "path": "weekly-review-planning",
+  "path_key": "weekly-review-planning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

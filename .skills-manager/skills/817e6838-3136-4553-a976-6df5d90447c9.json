@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "817e6838-3136-4553-a976-6df5d90447c9",
+  "path": "firecrawl-knowledge-ingest",
+  "path_key": "firecrawl-knowledge-ingest",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bea71f44-24be-4bc0-a30d-a09e9fed675e",
+  "path": "planning-workflows",
+  "path_key": "planning-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

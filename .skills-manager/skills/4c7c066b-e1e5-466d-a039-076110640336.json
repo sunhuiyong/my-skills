@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4c7c066b-e1e5-466d-a039-076110640336",
+  "path": "zoom-out",
+  "path_key": "zoom-out",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

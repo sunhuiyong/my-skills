@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bed0ca89-7aca-47f0-aad7-eb0e771f4c68",
+  "path": "firecrawl-competitive-intel",
+  "path_key": "firecrawl-competitive-intel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

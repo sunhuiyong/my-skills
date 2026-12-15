@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4fc5a6a7-1aae-4ea4-bb5c-fa9ba638fa4a",
+  "path": "dy-gorm-gen-tool",
+  "path_key": "dy-gorm-gen-tool",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

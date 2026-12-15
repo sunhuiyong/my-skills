@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b81c162-3a08-48e8-be5a-d89298d4ee85",
+  "path": "lark-mail",
+  "path_key": "lark-mail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

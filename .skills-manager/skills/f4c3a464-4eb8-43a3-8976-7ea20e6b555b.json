@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4c3a464-4eb8-43a3-8976-7ea20e6b555b",
+  "path": "firecrawl-build-onboarding",
+  "path_key": "firecrawl-build-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

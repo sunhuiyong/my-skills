@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6915d1c5-cf2b-489f-88a8-2763566c6262",
+  "path": "dy-api-conventions",
+  "path_key": "dy-api-conventions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

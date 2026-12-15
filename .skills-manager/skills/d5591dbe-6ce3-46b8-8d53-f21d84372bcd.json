@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d5591dbe-6ce3-46b8-8d53-f21d84372bcd",
+  "path": "lark-skill-maker",
+  "path_key": "lark-skill-maker",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

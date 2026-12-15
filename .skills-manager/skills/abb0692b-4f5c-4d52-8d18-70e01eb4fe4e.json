@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "abb0692b-4f5c-4d52-8d18-70e01eb4fe4e",
+  "path": "axolotl",
+  "path_key": "axolotl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

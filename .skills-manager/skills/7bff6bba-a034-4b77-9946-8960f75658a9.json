@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7bff6bba-a034-4b77-9946-8960f75658a9",
+  "path": "comet",
+  "path_key": "comet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

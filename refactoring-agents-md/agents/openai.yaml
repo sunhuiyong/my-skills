@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactor AGENTS.md"
+  short_description: "Split AGENTS.md into focused, linked guidance"
+  default_prompt: "Use $refactoring-agents-md to refactor this repository’s AGENTS.md with progressive disclosure."

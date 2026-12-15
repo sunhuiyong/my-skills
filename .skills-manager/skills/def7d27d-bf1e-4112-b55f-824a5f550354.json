@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "def7d27d-bf1e-4112-b55f-824a5f550354",
+  "path": "cpp-danmu-ipv6-upgrade",
+  "path_key": "cpp-danmu-ipv6-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

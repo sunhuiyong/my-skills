@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "837c0010-5412-452a-9f46-73bd076db4e6",
+  "path": "unsloth",
+  "path_key": "unsloth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

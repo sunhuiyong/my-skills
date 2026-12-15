@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "74aa19a0-0da4-4e68-8740-92941dc223bb",
+  "path": "serving-llms-vllm",
+  "path_key": "serving-llms-vllm",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

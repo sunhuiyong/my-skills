@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9342a02d-c817-436e-83ef-8e847b2af917",
+  "path": "lark-event",
+  "path_key": "lark-event",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

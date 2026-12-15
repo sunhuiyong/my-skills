@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "27106e3b-5ffa-4b35-b7ec-8d114574b436",
+  "path": "gitnexus-guide",
+  "path_key": "gitnexus-guide",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

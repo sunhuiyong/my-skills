@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aa428503-4b8f-498c-ad25-c1832a7f3b5f",
+  "path": "setup-matt-pocock-skills",
+  "path_key": "setup-matt-pocock-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

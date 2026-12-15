@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5a6985f2-4ace-4056-9fb0-63401627bd6b",
+  "path": "ponytail-audit",
+  "path_key": "ponytail-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25cc88b4-ec21-430a-910c-cce250095483",
+  "path": "implement",
+  "path_key": "implement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

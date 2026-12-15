@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91c9d3cc-66bd-49f4-9698-57dfa517d282",
+  "path": "system-design-feishu-docs",
+  "path_key": "system-design-feishu-docs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

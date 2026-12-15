@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0c3e305c-1346-4ead-a1be-8f25082cfe5b",
+  "path": "webhook-subscriptions",
+  "path_key": "webhook-subscriptions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

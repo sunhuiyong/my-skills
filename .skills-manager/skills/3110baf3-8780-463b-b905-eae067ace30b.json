@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3110baf3-8780-463b-b905-eae067ace30b",
+  "path": "productivity-document-and-saas-workflows",
+  "path_key": "productivity-document-and-saas-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

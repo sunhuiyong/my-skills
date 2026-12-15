@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a8b6efe6-a1f3-4d7e-bae1-709936b31375",
+  "path": "ssh-skill",
+  "path_key": "ssh-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

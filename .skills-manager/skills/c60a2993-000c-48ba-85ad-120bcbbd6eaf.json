@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c60a2993-000c-48ba-85ad-120bcbbd6eaf",
+  "path": "writing-shape",
+  "path_key": "writing-shape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

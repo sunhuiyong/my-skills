@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2a045ba9-c03c-45cd-8c32-e7dda0ae2feb",
+  "path": "hatch-pet",
+  "path_key": "hatch-pet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

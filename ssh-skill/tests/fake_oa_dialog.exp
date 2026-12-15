@@ -1,0 +1,10 @@
+#!/usr/bin/expect -f
+
+if {[string first "with hidden answer" [join $argv " "]] < 0} { exit 2 }
+switch -- $env(SSH_SKILL_TEST_OA_RESULT) {
+    success { puts "123456" }
+    cancel { puts "__SSH_SKILL_OA_CANCELLED__" }
+    timeout { puts "__SSH_SKILL_OA_TIMEOUT__" }
+    unavailable { exit 1 }
+    default { exit 2 }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1772d334-d877-4165-963f-ab047b761d97",
+  "path": "understand-dashboard",
+  "path_key": "understand-dashboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

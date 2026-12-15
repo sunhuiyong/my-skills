@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c191f880-5583-4d27-902c-853c0039192e",
+  "path": "dy-doc-api-2",
+  "path_key": "dy-doc-api-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

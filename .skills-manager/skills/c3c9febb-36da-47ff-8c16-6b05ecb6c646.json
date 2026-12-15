@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c3c9febb-36da-47ff-8c16-6b05ecb6c646",
+  "path": "gitnexus-plan",
+  "path_key": "gitnexus-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

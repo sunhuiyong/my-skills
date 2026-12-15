@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2577b4fd-ed3b-4bbe-adc4-2bf97cdc4c25",
+  "path": "weekly-duty-report-2",
+  "path_key": "weekly-duty-report-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

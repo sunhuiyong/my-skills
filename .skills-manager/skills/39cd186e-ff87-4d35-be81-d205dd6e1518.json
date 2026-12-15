@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "39cd186e-ff87-4d35-be81-d205dd6e1518",
+  "path": "grill-me",
+  "path_key": "grill-me",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

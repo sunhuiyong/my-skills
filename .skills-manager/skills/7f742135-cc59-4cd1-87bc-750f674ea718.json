@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f742135-cc59-4cd1-87bc-750f674ea718",
+  "path": "playwright",
+  "path_key": "playwright",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

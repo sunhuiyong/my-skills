@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "125c5597-5823-46be-848f-18f8d873b450",
+  "path": "superset-contribute",
+  "path_key": "superset-contribute",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

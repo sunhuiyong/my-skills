@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75848e44-95fa-4902-a7b0-16db25a604e3",
+  "path": "creative-artifact-production",
+  "path_key": "creative-artifact-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

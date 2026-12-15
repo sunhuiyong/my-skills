@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "958c589d-b256-4ed0-9164-b1e67b21e586",
+  "path": "dogfood",
+  "path_key": "dogfood",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

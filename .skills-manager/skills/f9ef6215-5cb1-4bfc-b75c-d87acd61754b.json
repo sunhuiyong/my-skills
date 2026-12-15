@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9ef6215-5cb1-4bfc-b75c-d87acd61754b",
+  "path": "pixel-art",
+  "path_key": "pixel-art",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

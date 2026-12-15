@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a56466d-f25f-4371-9e15-bee78d41ec74",
+  "path": "computer-use",
+  "path_key": "computer-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

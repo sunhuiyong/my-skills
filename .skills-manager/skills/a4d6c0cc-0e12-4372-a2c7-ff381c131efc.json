@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4d6c0cc-0e12-4372-a2c7-ff381c131efc",
+  "path": "finishing-a-development-branch",
+  "path_key": "finishing-a-development-branch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9f3fa10c-52b6-471d-88d0-9a675e7eb862",
+  "path": "amap-jsapi-skill",
+  "path_key": "amap-jsapi-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

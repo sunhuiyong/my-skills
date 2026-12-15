@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "15a7ad5b-97a3-4931-83b8-3b655a2856be",
+  "path": "baoyu-comic",
+  "path_key": "baoyu-comic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

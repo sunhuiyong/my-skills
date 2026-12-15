@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58f6ddfd-8fbe-44d6-92cc-ee72db4aa5c7",
+  "path": "api-migration-checklist-2",
+  "path_key": "api-migration-checklist-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

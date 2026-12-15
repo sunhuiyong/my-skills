@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "230cfc02-7563-4a5d-ab27-3a3bd2109f3a",
+  "path": "refactoring-agents-md",
+  "path_key": "refactoring-agents-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

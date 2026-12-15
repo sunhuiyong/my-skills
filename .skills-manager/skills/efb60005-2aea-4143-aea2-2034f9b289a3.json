@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb60005-2aea-4143-aea2-2034f9b289a3",
+  "path": "brainstorming",
+  "path_key": "brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

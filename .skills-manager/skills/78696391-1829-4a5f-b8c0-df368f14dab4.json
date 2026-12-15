@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78696391-1829-4a5f-b8c0-df368f14dab4",
+  "path": "lark-wiki",
+  "path_key": "lark-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "825b18fd-92c6-44e0-9aa4-2403a3b2b1ec",
+  "path": "ponytail-debt",
+  "path_key": "ponytail-debt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

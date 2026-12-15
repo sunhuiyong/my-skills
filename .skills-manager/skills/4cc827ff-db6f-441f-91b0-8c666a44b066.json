@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cc827ff-db6f-441f-91b0-8c666a44b066",
+  "path": "firecrawl-website-design-clone",
+  "path_key": "firecrawl-website-design-clone",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

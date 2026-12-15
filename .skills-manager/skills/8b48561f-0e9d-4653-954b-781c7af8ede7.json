@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b48561f-0e9d-4653-954b-781c7af8ede7",
+  "path": "gitnexus-impact-analysis",
+  "path_key": "gitnexus-impact-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

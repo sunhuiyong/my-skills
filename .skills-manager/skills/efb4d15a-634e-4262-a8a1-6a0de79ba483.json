@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "efb4d15a-634e-4262-a8a1-6a0de79ba483",
+  "path": "kanban-agent-orchestration",
+  "path_key": "kanban-agent-orchestration",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

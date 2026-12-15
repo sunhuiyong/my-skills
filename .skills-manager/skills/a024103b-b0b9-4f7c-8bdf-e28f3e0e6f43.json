@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a024103b-b0b9-4f7c-8bdf-e28f3e0e6f43",
+  "path": "superset-integrations",
+  "path_key": "superset-integrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

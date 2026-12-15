@@ -1,0 +1,32 @@
+#!/usr/bin/expect -f
+
+fconfigure stdout -buffering none
+set scenario $env(SSH_SKILL_TEST_EXEC_CASE)
+if {$scenario eq "auth_eof"} { exit 0 }
+puts -nonewline stdout "DouyuTV> "
+gets stdin target
+if {$target ne "test-host"} { exit 2 }
+if {$scenario eq "target_eof"} { exit 0 }
+puts -nonewline stdout "\r\nTest-Host$ "
+gets stdin command
+if {![regexp {__SSH_SKILL_DONE_[0-9]+__} $command marker]} { exit 2 }
+set remote_rc 0
+if {$scenario eq "nonzero"} {
+    puts "remote failure diagnostic"
+    set remote_rc 7
+} elseif {$scenario eq "large"} {
+    for {set i 0} {$i < 1000} {incr i} {
+        puts [format {output-%05d-%s} $i [string repeat x 80]]
+    }
+} elseif {$scenario eq "unbroken"} {
+    puts "BEGIN-LARGE:[string repeat z 90000]:END-LARGE"
+} else {
+    puts "partial-before-close"
+    if {$scenario eq "eof"} { exit 0 }
+    after 2500
+    exit 0
+}
+puts -nonewline stdout "\r\n$marker:$remote_rc\r\nTest-Host$ "
+gets stdin ignored
+puts -nonewline stdout "\r\nDouyuTV> "
+gets stdin ignored

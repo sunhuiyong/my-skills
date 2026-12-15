@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99af9606-30fc-4adf-bc56-320a9a9231e4",
+  "path": "lark-note",
+  "path_key": "lark-note",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

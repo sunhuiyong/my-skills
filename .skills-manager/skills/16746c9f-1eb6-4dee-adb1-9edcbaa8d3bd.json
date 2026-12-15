@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "16746c9f-1eb6-4dee-adb1-9edcbaa8d3bd",
+  "path": "to-spec",
+  "path_key": "to-spec",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

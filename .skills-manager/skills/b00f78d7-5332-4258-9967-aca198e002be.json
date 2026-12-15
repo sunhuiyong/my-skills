@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b00f78d7-5332-4258-9967-aca198e002be",
+  "path": "prototype",
+  "path_key": "prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

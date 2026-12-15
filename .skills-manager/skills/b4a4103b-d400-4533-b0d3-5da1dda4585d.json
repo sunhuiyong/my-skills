@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b4a4103b-d400-4533-b0d3-5da1dda4585d",
+  "path": "superset-orchestrate",
+  "path_key": "superset-orchestrate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

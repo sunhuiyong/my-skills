@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "744c248f-f2fd-43f0-a399-434d9dd93c3e",
+  "path": "config-center-service-config",
+  "path_key": "config-center-service-config",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

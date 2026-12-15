@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9acb8ae2-853e-4054-81b6-24f948229aac",
+  "path": "minerva-upgrade",
+  "path_key": "minerva-upgrade",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

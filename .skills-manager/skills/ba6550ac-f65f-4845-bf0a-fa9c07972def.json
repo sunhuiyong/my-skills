@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ba6550ac-f65f-4845-bf0a-fa9c07972def",
+  "path": "firecrawl-qa",
+  "path_key": "firecrawl-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,21 @@
+#!/usr/bin/expect -f
+
+fconfigure stdout -buffering none
+puts -nonewline stdout "DouyuTV> \033\[9D\033\[KDouyuTV> "
+set target_prompted_at [clock milliseconds]
+gets stdin target
+if {[string trim $target] ne "cpp.a108-26-4.live.volc-bj-a"} { exit 2 }
+if {[clock milliseconds] - $target_prompted_at > 3000} { exit 3 }
+puts -nonewline stdout "\r\n开始连接到 sunhuiyong@10.108.26.4\r\n\[sunhuiyong@cpp.a108-26-4.live.volc-bj-a ~\] "
+
+gets stdin command
+if {![regexp {__SSH_SKILL_DONE_[0-9]+__} $command marker]} { exit 2 }
+puts -nonewline stdout "\r\ntarget-host\r\n$marker:0\r\n\[sunhuiyong@cpp.a108-26-4.live.volc-bj-a ~\] "
+
+gets stdin ignored
+if {[info exists env(SSH_SKILL_TEST_CLEANUP_STALL)] && $env(SSH_SKILL_TEST_CLEANUP_STALL) eq "1"} {
+    gets stdin ignored
+    exit 0
+}
+puts -nonewline stdout "\r\nDouyuTV> "
+gets stdin ignored

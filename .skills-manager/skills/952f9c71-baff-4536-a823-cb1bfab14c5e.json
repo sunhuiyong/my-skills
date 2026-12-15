@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "952f9c71-baff-4536-a823-cb1bfab14c5e",
+  "path": "gen-postman-echo-2",
+  "path_key": "gen-postman-echo-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

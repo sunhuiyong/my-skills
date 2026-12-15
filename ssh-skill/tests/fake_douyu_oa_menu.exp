@@ -1,0 +1,19 @@
+#!/usr/bin/expect -f
+
+fconfigure stdout -buffering none
+puts -nonewline stdout "\[OA Auth Code\]: "
+gets stdin auth_code
+if {$auth_code ne "123456"} { exit 2 }
+puts -nonewline stdout "\r\nDouyuTV> "
+
+gets stdin target
+if {[string trim $target] ne "target-host"} { exit 2 }
+puts -nonewline stdout "\r\noperator@target\$ "
+
+gets stdin command
+if {![regexp {__SSH_SKILL_DONE_[0-9]+__} $command marker]} { exit 2 }
+puts -nonewline stdout "\r\ntarget-host\r\n$marker:0\r\noperator@target\$ "
+
+gets stdin ignored
+puts -nonewline stdout "\r\nDouyuTV> "
+gets stdin ignored

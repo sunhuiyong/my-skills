@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66213dcf-1a0c-4bae-bdaa-dee96c3fbfed",
+  "path": "spotify",
+  "path_key": "spotify",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "99750387-8332-40e4-8478-399163de344c",
+  "path": "Learn",
+  "path_key": "learn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

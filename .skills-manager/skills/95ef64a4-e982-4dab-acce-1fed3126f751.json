@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "95ef64a4-e982-4dab-acce-1fed3126f751",
+  "path": "firecrawl-build-interact",
+  "path_key": "firecrawl-build-interact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

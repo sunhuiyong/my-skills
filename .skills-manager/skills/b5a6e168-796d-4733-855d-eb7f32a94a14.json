@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5a6e168-796d-4733-855d-eb7f32a94a14",
+  "path": "gitnexus-review",
+  "path_key": "gitnexus-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

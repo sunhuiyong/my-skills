@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa90899e-701d-4ca3-ba33-9f151325cb6f",
+  "path": "gitnexus-debugging-2",
+  "path_key": "gitnexus-debugging-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

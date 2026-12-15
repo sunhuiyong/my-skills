@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "52b13194-1abf-484e-88a8-8e317df55335",
+  "path": "lark-openapi-explorer",
+  "path_key": "lark-openapi-explorer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ddf1d89-3246-4936-9e50-13704a20b607",
+  "path": "lark-shared",
+  "path_key": "lark-shared",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

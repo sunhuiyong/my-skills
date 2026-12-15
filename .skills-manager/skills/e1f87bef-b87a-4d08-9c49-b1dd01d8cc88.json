@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1f87bef-b87a-4d08-9c49-b1dd01d8cc88",
+  "path": "ponytail-review",
+  "path_key": "ponytail-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

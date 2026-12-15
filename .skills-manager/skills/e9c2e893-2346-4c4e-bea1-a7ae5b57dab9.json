@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9c2e893-2346-4c4e-bea1-a7ae5b57dab9",
+  "path": "firecrawl-shop",
+  "path_key": "firecrawl-shop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd81e721-7d90-4163-9032-e512c250d95c",
+  "path": "firecrawl-lead-research",
+  "path_key": "firecrawl-lead-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "40abdcf1-6039-40d5-87f3-f3652262d63e",
+  "path": "openhue",
+  "path_key": "openhue",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

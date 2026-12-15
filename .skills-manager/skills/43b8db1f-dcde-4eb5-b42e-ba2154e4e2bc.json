@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43b8db1f-dcde-4eb5-b42e-ba2154e4e2bc",
+  "path": "macos-computer-use",
+  "path_key": "macos-computer-use",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

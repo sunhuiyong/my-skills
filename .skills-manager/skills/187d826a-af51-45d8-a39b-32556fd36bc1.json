@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "187d826a-af51-45d8-a39b-32556fd36bc1",
+  "path": "hermes-s6-container-supervision",
+  "path_key": "hermes-s6-container-supervision",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

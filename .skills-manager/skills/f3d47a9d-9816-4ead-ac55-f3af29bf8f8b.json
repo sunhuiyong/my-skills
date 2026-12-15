@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f3d47a9d-9816-4ead-ac55-f3af29bf8f8b",
+  "path": "querying-huaweicloud-lts-2",
+  "path_key": "querying-huaweicloud-lts-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

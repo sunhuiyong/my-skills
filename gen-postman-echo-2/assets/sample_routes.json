@@ -1,0 +1,19 @@
+{
+  "comment": "Example routes extracted from internal/app/controller/peacematch/group.go:69-72",
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/api/v1/groups",
+      "handler": "GroupHandler.List",
+      "description": "List all groups",
+      "expectedStatus": [200]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/groups",
+      "handler": "GroupHandler.Create",
+      "description": "Create a new group",
+      "expectedStatus": [201, 400, 422]
+    }
+  ]
+}

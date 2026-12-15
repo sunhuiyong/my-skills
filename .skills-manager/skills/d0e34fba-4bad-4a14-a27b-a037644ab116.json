@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d0e34fba-4bad-4a14-a27b-a037644ab116",
+  "path": "superset-environment",
+  "path_key": "superset-environment",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

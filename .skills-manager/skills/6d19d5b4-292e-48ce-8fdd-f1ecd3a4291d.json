@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d19d5b4-292e-48ce-8fdd-f1ecd3a4291d",
+  "path": "cpp-rpc-debug",
+  "path_key": "cpp-rpc-debug",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

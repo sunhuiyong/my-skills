@@ -1,0 +1,4 @@
+interface:
+  display_name: "查询华为云 LTS 日志"
+  short_description: "用 query-lts.sh 查询 C++ 服务日志、按 UID/房间追踪流水、慢 RPC 与新增异常日志"
+  default_prompt: "Use $querying-huaweicloud-lts to query C++ service logs via scripts/query-lts.sh (--from-clipboard, --since/--until, --summary); never write ad-hoc LTS request code."

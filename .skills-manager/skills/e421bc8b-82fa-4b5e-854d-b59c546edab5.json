@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e421bc8b-82fa-4b5e-854d-b59c546edab5",
+  "path": "superset-browser",
+  "path_key": "superset-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

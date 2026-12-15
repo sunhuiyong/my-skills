@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c34c4d08-d328-4a00-ab4f-90adb39bc14f",
+  "path": "protocol-reverse-engineering",
+  "path_key": "protocol-reverse-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

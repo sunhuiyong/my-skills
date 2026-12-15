@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c963e2a7-ed93-440d-b20e-ea67fd906247",
+  "path": "inspecting-hermes-desktop-dom",
+  "path_key": "inspecting-hermes-desktop-dom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

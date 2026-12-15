@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "264a8c94-8f97-41ad-bc29-d59f616677e6",
+  "path": "gitnexus-lfg",
+  "path_key": "gitnexus-lfg",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

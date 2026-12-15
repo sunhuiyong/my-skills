@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "825d1886-fcfd-4e8c-ae14-40b877ec2772",
+  "path": "external-coding-agents",
+  "path_key": "external-coding-agents",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

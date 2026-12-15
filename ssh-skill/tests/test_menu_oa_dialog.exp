@@ -1,0 +1,67 @@
+#!/usr/bin/expect -f
+
+set production_script [lindex $argv 0]
+set scenario [lindex $argv 1]
+set root [file dirname [file normalize [info script]]]
+set fake_menu [file join $root fake_douyu_oa_menu.exp]
+set fake_dialog [file join $root fake_oa_dialog.exp]
+set stream [open $production_script r]
+set script [read $stream]
+close $stream
+set original {spawn -noecho /usr/bin/ssh -tt -F $ssh_config $alias}
+set simulated "spawn -noecho /usr/bin/expect -f $fake_menu"
+set script [string map [list $original $simulated /usr/bin/osascript "/usr/bin/expect -f $fake_dialog --"] $script]
+if {[string first $simulated $script] < 0} { error "spawn substitution did not apply" }
+set env(SSH_SKILL_TEST_OA_RESULT) $scenario
+
+set simulated_path [file join /private/tmp "douyu-oa-sim-[pid].exp"]
+set transcript_path [file join /private/tmp "douyu-oa-transcript-[pid].log"]
+set script_stream [open $simulated_path w]
+puts -nonewline $script_stream $script
+close $script_stream
+set transcript_stream [open $transcript_path w]
+close $transcript_stream
+
+log_user 0
+spawn -noecho /usr/bin/expect -f $simulated_path prod target-host hostname 7 $transcript_path
+expect {
+    -re {\[OA Auth Code\]: } {
+        error "unexpected terminal fallback without a visible interactive terminal"
+    }
+    -re {\{"success":(true|false)[^\r\n]*\}} { set result $expect_out(0,string) }
+    eof { set result $expect_out(buffer) }
+    timeout { set result "timed out" }
+}
+catch {expect eof}
+set completion [wait]
+set status [lindex $completion 3]
+set transcript_stream [open $transcript_path r]
+set transcript [read $transcript_stream]
+close $transcript_stream
+file delete $simulated_path $transcript_path
+
+if {$scenario eq "success"} {
+    if {$status != 0 || ![string match {*"success":true*} $result] || ![string match {*target-host*} $transcript]} {
+        puts stderr "FAILED scenario=$scenario status=$status result=$result transcript=$transcript"
+        exit 1
+    }
+} else {
+    if {$status == 0 || ![string match {*"stage":"auth"*} $result]} {
+        puts stderr "FAILED scenario=$scenario status=$status result=$result transcript=$transcript"
+        exit 1
+    }
+    switch -- $scenario {
+        cancel { set expected_message "OA code entry cancelled"; set expected_status 3 }
+        timeout { set expected_message "timed out waiting for the OA code"; set expected_status 124 }
+        unavailable { set expected_message "visible interactive terminal"; set expected_status 3 }
+    }
+    if {$status != $expected_status || [string first $expected_message $result] < 0} {
+        puts stderr "FAILED scenario=$scenario status=$status result=$result"
+        exit 1
+    }
+}
+if {[string first "123456" "$result$transcript"] >= 0} {
+    puts stderr "FAILED OA code leaked to output or transcript"
+    exit 1
+}
+puts "PASS: $scenario OA dialog"

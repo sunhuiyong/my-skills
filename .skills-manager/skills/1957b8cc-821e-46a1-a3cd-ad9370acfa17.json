@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1957b8cc-821e-46a1-a3cd-ad9370acfa17",
+  "path": "firecrawl-lead-gen",
+  "path_key": "firecrawl-lead-gen",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

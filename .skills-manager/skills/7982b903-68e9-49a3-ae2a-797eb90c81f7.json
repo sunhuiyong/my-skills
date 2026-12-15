@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7982b903-68e9-49a3-ae2a-797eb90c81f7",
+  "path": "lark-minutes",
+  "path_key": "lark-minutes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "900194cf-9136-4db3-bef9-c2d75ac9dc36",
+  "path": "cpp-ipv6-rollout",
+  "path_key": "cpp-ipv6-rollout",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

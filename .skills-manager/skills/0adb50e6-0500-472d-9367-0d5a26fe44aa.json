@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0adb50e6-0500-472d-9367-0d5a26fe44aa",
+  "path": "lark-whiteboard",
+  "path_key": "lark-whiteboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

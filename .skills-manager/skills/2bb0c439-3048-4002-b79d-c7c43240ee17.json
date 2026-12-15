@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2bb0c439-3048-4002-b79d-c7c43240ee17",
+  "path": "blocked-page-recovery",
+  "path_key": "blocked-page-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

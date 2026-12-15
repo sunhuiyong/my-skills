@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "06a4f244-f0b5-4acc-8bb5-8d08bdf5e603",
+  "path": "understand-domain",
+  "path_key": "understand-domain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4f2231f5-459e-41e6-815d-58d2de19c1a0",
+  "path": "baoyu-article-illustrator",
+  "path_key": "baoyu-article-illustrator",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

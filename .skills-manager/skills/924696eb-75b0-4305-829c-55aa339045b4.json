@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "924696eb-75b0-4305-829c-55aa339045b4",
+  "path": "to-prd",
+  "path_key": "to-prd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

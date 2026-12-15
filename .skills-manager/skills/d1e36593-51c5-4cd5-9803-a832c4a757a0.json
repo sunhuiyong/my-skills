@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1e36593-51c5-4cd5-9803-a832c4a757a0",
+  "path": "writing-skills",
+  "path_key": "writing-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

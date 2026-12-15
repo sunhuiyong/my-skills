@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08d172c7-7591-46cb-a74f-2bfc5587eaf8",
+  "path": "gitnexus-taint-analysis",
+  "path_key": "gitnexus-taint-analysis",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

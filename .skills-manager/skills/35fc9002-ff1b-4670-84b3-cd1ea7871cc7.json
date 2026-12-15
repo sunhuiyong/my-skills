@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35fc9002-ff1b-4670-84b3-cd1ea7871cc7",
+  "path": "graphify-3",
+  "path_key": "graphify-3",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

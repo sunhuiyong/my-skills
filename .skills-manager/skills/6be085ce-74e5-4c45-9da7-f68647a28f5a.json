@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6be085ce-74e5-4c45-9da7-f68647a28f5a",
+  "path": "gitnexus-cli-3",
+  "path_key": "gitnexus-cli-3",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

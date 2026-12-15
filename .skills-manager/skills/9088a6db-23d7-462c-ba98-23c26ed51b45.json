@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9088a6db-23d7-462c-ba98-23c26ed51b45",
+  "path": "fine-tuning-with-trl",
+  "path_key": "fine-tuning-with-trl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

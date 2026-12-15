@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f8a88f6d-3ae5-4ba9-8f8e-14e56ff3f392",
+  "path": "understand-explain",
+  "path_key": "understand-explain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

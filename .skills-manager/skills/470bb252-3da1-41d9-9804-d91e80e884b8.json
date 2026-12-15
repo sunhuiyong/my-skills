@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "470bb252-3da1-41d9-9804-d91e80e884b8",
+  "path": "firecrawl-research-papers",
+  "path_key": "firecrawl-research-papers",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

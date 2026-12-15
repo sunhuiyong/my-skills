@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e94312e-cee8-4f4d-bd72-9614aeca3920",
+  "path": "writing-great-skills",
+  "path_key": "writing-great-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

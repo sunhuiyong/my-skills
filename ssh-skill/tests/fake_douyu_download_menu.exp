@@ -1,0 +1,45 @@
+#!/usr/bin/expect -f
+
+fconfigure stdout -buffering none
+puts -nonewline stdout "DouyuTV> "
+gets stdin target
+if {[string trim $target] ne "cpp.a108-26-4.live.volc-bj-a"} { exit 2 }
+puts -nonewline stdout "\r\n开始连接到 sunhuiyong@10.108.26.4\r\n\[sunhuiyong@cpp.a108-26-4.live.volc-bj-a ~\] "
+
+gets stdin command
+if {![regexp {__SSH_SKILL_FILE_[a-f0-9]{32}__} $command marker]} { exit 2 }
+set scenario $env(SSH_SKILL_TEST_CASE)
+set sha "470acd666041e0e792bf67fd943da9876998b394b1457f5dabc71cdb14d06034"
+switch -- $scenario {
+    hash_mismatch { set sha [string repeat 0 64] }
+    remote_missing {
+        puts -nonewline stdout "\r\n$marker:ERROR:not_regular_file\r\n"
+        gets stdin ignored
+        exit 0
+    }
+    oversized {
+        puts -nonewline stdout "\r\n$marker:ERROR:file_too_large\r\n"
+        gets stdin ignored
+        exit 0
+    }
+    truncated {
+        puts -nonewline stdout "\r\n$marker:BEGIN:21:$sha\r\n"
+        puts -nonewline stdout "c2VydmljZS1jb25maWctc2VjcmV0\r\n"
+        exit 0
+    }
+    binary {
+        puts -nonewline stdout "\r\n$marker:BEGIN:10:140114ab80a9c37b9656db02dfd6680390912d25e7da4a3f6575f09a2f7c6592\r\n"
+        puts -nonewline stdout "AP+AY29uZmlnAA==\r\n$marker:END\r\n"
+        gets stdin ignored
+        exit 0
+    }
+}
+puts -nonewline stdout "\r\n$marker:BEGIN:21:$sha\r\n"
+if {$scenario eq "invalid_payload"} {
+    puts -nonewline stdout "not base64!\r\n"
+    gets stdin ignored
+    exit 0
+}
+puts -nonewline stdout "c2VydmljZS1jb25maWctc2VjcmV0\r\n"
+puts -nonewline stdout "$marker:END\r\n"
+gets stdin ignored

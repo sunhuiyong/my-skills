@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58e6ac57-886b-4169-be8f-6b17c555df12",
+  "path": "dy-baselib-skill",
+  "path_key": "dy-baselib-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

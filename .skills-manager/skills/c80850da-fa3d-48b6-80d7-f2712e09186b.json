@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c80850da-fa3d-48b6-80d7-f2712e09186b",
+  "path": "mlops-model-lifecycle",
+  "path_key": "mlops-model-lifecycle",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

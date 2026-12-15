@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dc94a80c-f3d7-4712-896c-e9fded6b7e24",
+  "path": "firecrawl-market-research",
+  "path_key": "firecrawl-market-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

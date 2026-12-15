@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "625f73b8-3ee9-4e6b-b4d1-a24150149140",
+  "path": "cpp-dev-branch-test",
+  "path_key": "cpp-dev-branch-test",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

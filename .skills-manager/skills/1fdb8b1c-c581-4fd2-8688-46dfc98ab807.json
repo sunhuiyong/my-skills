@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1fdb8b1c-c581-4fd2-8688-46dfc98ab807",
+  "path": "resolving-merge-conflicts",
+  "path_key": "resolving-merge-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

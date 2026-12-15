@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5b5ee169-016b-4e8d-8a29-1957e248246c",
+  "path": "media-content-production",
+  "path_key": "media-content-production",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

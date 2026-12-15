@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b569221b-3399-4057-8dab-b53c84e2c353",
+  "path": "understand-diff",
+  "path_key": "understand-diff",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

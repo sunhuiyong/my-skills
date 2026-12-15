@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1906c9a3-96f1-4f9c-abb0-b04f17a27a8f",
+  "path": "meeting-action-items",
+  "path_key": "meeting-action-items",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

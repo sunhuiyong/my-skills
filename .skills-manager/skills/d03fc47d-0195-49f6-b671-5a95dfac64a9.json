@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d03fc47d-0195-49f6-b671-5a95dfac64a9",
+  "path": "software-quality-and-delivery",
+  "path_key": "software-quality-and-delivery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

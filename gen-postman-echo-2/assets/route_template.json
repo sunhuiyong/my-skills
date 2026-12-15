@@ -1,0 +1,25 @@
+{
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/api/v1/resource",
+      "handler": "HandlerName.MethodName",
+      "description": "Brief description of what this endpoint does",
+      "expectedStatus": [200, 404]
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/resource",
+      "handler": "HandlerName.Create",
+      "description": "Create a new resource",
+      "expectedStatus": [201, 400, 422]
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/resource/:id",
+      "handler": "HandlerName.GetByID",
+      "description": "Get resource by ID",
+      "expectedStatus": [200, 404]
+    }
+  ]
+}

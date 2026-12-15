@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c5d89060-c7cd-416c-a498-f40bc1dcbe1a",
+  "path": "browser-auth-flows",
+  "path_key": "browser-auth-flows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

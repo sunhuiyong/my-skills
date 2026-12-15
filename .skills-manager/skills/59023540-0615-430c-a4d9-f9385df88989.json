@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "59023540-0615-430c-a4d9-f9385df88989",
+  "path": "dy-mermaid",
+  "path_key": "dy-mermaid",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

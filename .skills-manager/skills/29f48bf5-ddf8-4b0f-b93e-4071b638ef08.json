@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "29f48bf5-ddf8-4b0f-b93e-4071b638ef08",
+  "path": "querying-service-table-ddl",
+  "path_key": "querying-service-table-ddl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

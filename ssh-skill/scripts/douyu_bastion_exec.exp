@@ -1,0 +1,229 @@
+#!/usr/bin/expect -f
+
+encoding system cp936
+set timeout [lindex $argv 3]
+set transcript_path [lindex $argv 4]
+set alias [lindex $argv 0]
+set target [lindex $argv 1]
+set remote_command [lindex $argv 2]
+set mode [lindex $argv 5]
+set file_marker [lindex $argv 6]
+set max_file_bytes [lindex $argv 7]
+set ssh_config [file normalize ~/.ssh/config]
+set marker "__SSH_SKILL_DONE_[pid]__"
+
+proc append_transcript {text} {
+    global transcript_path mode
+    if {$mode eq "download"} { return }
+    set stream [open $transcript_path a]
+    fconfigure $stream -encoding utf-8
+    puts -nonewline $stream $text
+    close $stream
+}
+
+proc receive_file {remote_command} {
+    global transcript_path file_marker max_file_bytes timeout
+    set stream [open $transcript_path w]
+    fconfigure $stream -encoding ascii -translation lf
+    set state waiting
+    set encoded_chars 0
+    set max_encoded_chars [expr {(($max_file_bytes + 2) / 3) * 4}]
+    match_max 16384
+    send -- "$remote_command\r"
+    while {1} {
+        expect {
+            -re {([^\r\n]*)\r*\n} {
+                set line $expect_out(1,string)
+                if {$state eq "waiting"} {
+                    if {[regexp [format {^%s:ERROR:(not_regular_file|file_too_large)$} $file_marker] $line -> reason]} {
+                        close $stream
+                        finish_error $reason "remote file cannot be downloaded" 4
+                    }
+                    if {[regexp [format {^%s:BEGIN:([0-9]+):([0-9a-f]{64})$} $file_marker] $line -> size digest]} {
+                        if {$size > $max_file_bytes} {
+                            close $stream
+                            finish_error "file_too_large" "remote file exceeds limit" 4
+                        }
+                        set state payload
+                    }
+                } elseif {$line eq "${file_marker}:END"} {
+                    close $stream
+                    send -- "exit\r"
+                    puts "{\"success\":true,\"size_bytes\":$size,\"sha256\":\"$digest\"}"
+                    exit 0
+                } elseif {$line ne ""} {
+                    if {![regexp {^[A-Za-z0-9+/]*={0,2}$} $line]} {
+                        close $stream
+                        finish_error "invalid_payload" "invalid encoded file data" 5
+                    }
+                    incr encoded_chars [string length $line]
+                    if {$encoded_chars > $max_encoded_chars} {
+                        close $stream
+                        finish_error "file_too_large" "remote file exceeds limit" 4
+                    }
+                    puts $stream $line
+                }
+            }
+            timeout {
+                close $stream
+                finish_error "command_timeout" "remote command outcome is unknown after timeout" 124
+            }
+            eof {
+                close $stream
+                finish_error "connection_closed" "connection closed before file completion marker" 5
+            }
+        }
+    }
+}
+
+proc finish_error {stage message code} {
+    puts "{\"success\":false,\"stage\":\"$stage\",\"message\":\"$message\"}"
+    exit $code
+}
+
+if {$mode eq "download" && (![regexp {^__SSH_SKILL_FILE_[a-f0-9]{32}__$} $file_marker] || ![string is integer -strict $max_file_bytes])} {
+    finish_error "arguments" "invalid download protocol arguments" 3
+}
+
+proc read_oa_code {alias bastion_id} {
+    global timeout spawn_id
+    if {$::tcl_platform(os) eq "Darwin"} {
+        set dialog_script [format {
+try
+    set oaReply to display dialog "Enter OA verification code" default answer "" with hidden answer buttons {"Cancel", "Continue"} default button "Continue" giving up after %d
+    if gave up of oaReply then return "__SSH_SKILL_OA_TIMEOUT__"
+    return text returned of oaReply
+on error errMessage number errNumber
+    if errNumber is -128 then return "__SSH_SKILL_OA_CANCELLED__"
+    error errMessage number errNumber
+end try
+} $timeout]
+        if {![catch {spawn -noecho /usr/bin/osascript -e $dialog_script}]} {
+            set dialog_id $spawn_id
+            expect {
+                -i $dialog_id
+                eof { set code [string trim $expect_out(buffer)] }
+                timeout {
+                    close -i $dialog_id
+                    wait -i $dialog_id
+                    finish_error "auth" "timed out waiting for the OA code" 124
+                }
+            }
+            set dialog_status [lindex [wait -i $dialog_id] 3]
+            set spawn_id $bastion_id
+            if {$dialog_status == 0} {
+                if {$code eq "__SSH_SKILL_OA_CANCELLED__"} {
+                    finish_error "auth" "OA code entry cancelled" 3
+                }
+                if {$code eq "__SSH_SKILL_OA_TIMEOUT__"} {
+                    finish_error "auth" "timed out waiting for the OA code" 124
+                }
+                if {$code eq ""} {
+                    finish_error "auth" "OA code cannot be empty" 3
+                }
+                return $code
+            }
+        }
+    }
+
+    if {[catch {stty -echo}]} {
+        finish_error "auth" "OA dialog unavailable; run from a visible interactive terminal" 3
+    }
+    send_error "($alias) \[OA Auth Code\]: "
+    expect_user {
+        -re {([^\r\n]+)\r?\n} { set code $expect_out(1,string) }
+        timeout {
+            stty echo
+            send_error "\n"
+            finish_error "auth" "timed out waiting for the OA code" 124
+        }
+        eof {
+            stty echo
+            send_error "\n"
+            finish_error "auth" "OA code input closed" 3
+        }
+    }
+    stty echo
+    send_error "\n"
+    return $code
+}
+
+log_user 0
+spawn -noecho /usr/bin/ssh -tt -F $ssh_config $alias
+expect {
+    -re {\[OA Auth Code\]: ?$} {
+        set auth_code [read_oa_code $alias $spawn_id]
+        send -- "$auth_code\r"
+        exp_continue
+    }
+    -re {DouyuTV> } {
+        set auth_transcript $expect_out(buffer)
+        if {[info exists auth_code]} {
+            set auth_transcript [string map [list $auth_code "\[REDACTED\]"] $auth_transcript]
+        }
+        append_transcript $auth_transcript
+    }
+    timeout { finish_error "auth" "timed out waiting for the bastion menu" 124 }
+    eof { finish_error "auth" "bastion connection closed before the menu appeared" 3 }
+}
+
+send -- "$target\r"
+expect {
+    -re {[^\r\n]*[\$#] ?$} { append_transcript $expect_out(buffer) }
+    -re {[^\r\n]*\] ?$} { append_transcript $expect_out(buffer) }
+    -re {\r?\nDouyuTV> } {
+        append_transcript $expect_out(buffer)
+        finish_error "target" "menu target was not selected" 4
+    }
+    timeout {
+        append_transcript $expect_out(buffer)
+        finish_error "target" "timed out waiting for the target shell" 124
+    }
+    eof {
+        append_transcript $expect_out(buffer)
+        finish_error "target" "connection closed before the target shell appeared" 4
+    }
+}
+
+if {$mode eq "download"} {
+    receive_file $remote_command
+}
+
+send -- "($remote_command); __ssh_skill_rc=\$?; echo $marker:\$__ssh_skill_rc\r"
+expect {
+    -re [format {%s:([0-9]+)} $marker] {
+        append_transcript $expect_out(buffer)
+        set remote_rc $expect_out(1,string)
+    }
+    full_buffer {
+        append_transcript $expect_out(buffer)
+        exp_continue -continue_timer
+    }
+    timeout {
+        # timeout does not refresh expect_out(buffer); drain the current partial output.
+        expect {
+            -timeout 0
+            -re {(?s).+} { append_transcript $expect_out(buffer) }
+            timeout {}
+            eof { append_transcript $expect_out(buffer) }
+        }
+        finish_error "command" "remote command outcome is unknown after timeout" 124
+    }
+    eof {
+        append_transcript $expect_out(buffer)
+        finish_error "command" "connection closed before the command result marker" 5
+    }
+}
+
+send -- "exit\r"
+set timeout 1
+expect {
+    -re {DouyuTV> } {
+        append_transcript $expect_out(buffer)
+        send -- "q\r"
+    }
+    eof { append_transcript $expect_out(buffer) }
+    timeout { append_transcript $expect_out(buffer) }
+}
+puts "{\"success\":true,\"exit_code\":$remote_rc}"
+exit $remote_rc

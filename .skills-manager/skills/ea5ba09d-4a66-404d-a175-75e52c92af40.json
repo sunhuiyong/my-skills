@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ea5ba09d-4a66-404d-a175-75e52c92af40",
+  "path": "cpp-danmu-ipv6-review",
+  "path_key": "cpp-danmu-ipv6-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

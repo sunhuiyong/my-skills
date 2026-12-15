@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8d75318-bc22-4d68-9016-d53d106b3cdf",
+  "path": "understand-onboard",
+  "path_key": "understand-onboard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

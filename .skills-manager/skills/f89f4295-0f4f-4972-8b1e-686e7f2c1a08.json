@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f89f4295-0f4f-4972-8b1e-686e7f2c1a08",
+  "path": "writing-fragments",
+  "path_key": "writing-fragments",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

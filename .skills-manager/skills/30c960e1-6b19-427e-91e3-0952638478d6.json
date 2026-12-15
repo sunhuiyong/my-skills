@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30c960e1-6b19-427e-91e3-0952638478d6",
+  "path": "querying-live-cpp-service-logs",
+  "path_key": "querying-live-cpp-service-logs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

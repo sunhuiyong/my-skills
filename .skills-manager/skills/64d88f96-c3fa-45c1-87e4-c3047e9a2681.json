@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64d88f96-c3fa-45c1-87e4-c3047e9a2681",
+  "path": "ponytail-gain",
+  "path_key": "ponytail-gain",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

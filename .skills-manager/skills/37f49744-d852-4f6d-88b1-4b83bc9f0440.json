@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "37f49744-d852-4f6d-88b1-4b83bc9f0440",
+  "path": "superset-standup",
+  "path_key": "superset-standup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

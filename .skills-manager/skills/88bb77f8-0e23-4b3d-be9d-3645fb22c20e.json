@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "88bb77f8-0e23-4b3d-be9d-3645fb22c20e",
+  "path": "lark-vc-agent",
+  "path_key": "lark-vc-agent",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49bc1c66-8c8f-457c-b034-748cae3d1d22",
+  "path": "firecrawl-workflows",
+  "path_key": "firecrawl-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

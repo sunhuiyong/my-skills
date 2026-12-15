@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1479d69e-058f-47bd-95f2-f7a64e670769",
+  "path": "understand-chat",
+  "path_key": "understand-chat",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

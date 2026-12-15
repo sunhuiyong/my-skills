@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b7994717-2077-4d4f-b543-357c402f4a09",
+  "path": "firecrawl-seo-audit",
+  "path_key": "firecrawl-seo-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

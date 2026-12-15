@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "58cf3054-8413-4740-9385-cad55e9289f8",
+  "path": "migrate-to-shoehorn",
+  "path_key": "migrate-to-shoehorn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

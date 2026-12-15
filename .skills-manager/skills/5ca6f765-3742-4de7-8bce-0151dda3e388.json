@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5ca6f765-3742-4de7-8bce-0151dda3e388",
+  "path": "understand-knowledge",
+  "path_key": "understand-knowledge",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

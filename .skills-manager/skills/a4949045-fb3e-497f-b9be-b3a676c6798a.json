@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4949045-fb3e-497f-b9be-b3a676c6798a",
+  "path": "coding-style-skill",
+  "path_key": "coding-style-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

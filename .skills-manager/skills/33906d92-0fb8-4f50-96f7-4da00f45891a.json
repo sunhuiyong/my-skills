@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33906d92-0fb8-4f50-96f7-4da00f45891a",
+  "path": "ubiquitous-language",
+  "path_key": "ubiquitous-language",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f64a5f35-1746-484f-8e36-4a8beb25a166",
+  "path": "lark-im",
+  "path_key": "lark-im",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

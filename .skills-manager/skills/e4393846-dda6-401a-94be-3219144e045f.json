@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4393846-dda6-401a-94be-3219144e045f",
+  "path": "lark-workflow-meeting-summary",
+  "path_key": "lark-workflow-meeting-summary",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
